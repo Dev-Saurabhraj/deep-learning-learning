@@ -1,0 +1,20 @@
+{
+  "name": "deep-learning-notes",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive unit-wise notes and 3D labs for CS312B Deep Learning & Gen-AI",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "build": "node build.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@fontsource-variable/recursive": "^5.1.0",
+    "@fontsource/atkinson-hyperlegible": "^5.1.0",
+    "katex": "^0.19.1",
+    "three": "^0.170.0"
+  }
+}
